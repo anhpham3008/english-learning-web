@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>English Learning</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <h1 class="logo">English Learning</h1>
+
+      <ul class="menu">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#vocabulary">Từ vựng</a></li>
+        <li><a href="#grammar">Ngữ pháp</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Học tiếng Anh dễ hiểu mỗi ngày</h2>
+        <p>
+          Website giúp bạn học từ vựng, ngữ pháp và luyện quiz tiếng Anh cơ bản.
+        </p>
+        <a href="#vocabulary" class="btn">Bắt đầu học</a>
+      </div>
+    </section>
+
+    <section id="vocabulary" class="section">
+      <h2>Từ vựng theo chủ đề</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Family</h3>
+          <p><strong>Father</strong>: bố</p>
+          <p><strong>Mother</strong>: mẹ</p>
+          <p><strong>Brother</strong>: anh/em trai</p>
+          <p><strong>Sister</strong>: chị/em gái</p>
+        </div>
+
+        <div class="card">
+          <h3>School</h3>
+          <p><strong>Teacher</strong>: giáo viên</p>
+          <p><strong>Student</strong>: học sinh</p>
+          <p><strong>Book</strong>: quyển sách</p>
+          <p><strong>Pen</strong>: cây bút</p>
+        </div>
+
+        <div class="card">
+          <h3>Travel</h3>
+          <p><strong>Airport</strong>: sân bay</p>
+          <p><strong>Hotel</strong>: khách sạn</p>
+          <p><strong>Ticket</strong>: vé</p>
+          <p><strong>Map</strong>: bản đồ</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="grammar" class="section bg-light">
+      <h2>Ngữ pháp cơ bản</h2>
+
+      <div class="lesson">
+        <h3>Thì hiện tại đơn - Present Simple</h3>
+        <p>Dùng để nói về thói quen, sự thật hiển nhiên hoặc hành động lặp lại.</p>
+
+        <h4>Công thức:</h4>
+        <p><strong>I/You/We/They + V</strong></p>
+        <p><strong>He/She/It + V-s/es</strong></p>
+
+        <h4>Ví dụ:</h4>
+        <ul>
+          <li>I study English every day.</li>
+          <li>She likes music.</li>
+          <li>They play football on Sundays.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <h2>Quiz tiếng Anh</h2>
+
+      <div class="quiz-box">
+        <p id="question">Câu hỏi sẽ hiển thị ở đây</p>
+
+        <div id="answers" class="answers"></div>
+
+        <button id="nextBtn" class="btn">Câu tiếp theo</button>
+
+        <p id="score"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 English Learning. Created by you.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
